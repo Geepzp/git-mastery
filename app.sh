@@ -1,3 +1,4 @@
 #!/bin/bash
-
-echo "Welcome to the master branch"
+echo "Welcome to DevOps"
+echo "Main and feature branches successfully merged"
+echo "Feature branch update"
