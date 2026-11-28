@@ -1,2 +1,3 @@
 #!/bin/bash
-Welcome to devops
+
+echo "Welcome to the master branch"
